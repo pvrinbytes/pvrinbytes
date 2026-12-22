@@ -1,80 +1,55 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,45:0B3154,100:087CA7&height=200&section=header&text=PARAMVIR%20PAL&fontSize=46&fontColor=EAF8FF&fontAlignY=38&desc=Curiosity%20into%20code.%20Ideas%20into%20reality.&descSize=14&descAlignY=60&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,45:0B3154,100:087CA7&height=190&section=header&text=Paramvir%20Pal&fontSize=46&fontColor=EAF8FF&fontAlignY=38&desc=Turning%20ideas%20into%20intelligent%20systems.&descSize=14&descAlignY=60&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=2800&pause=900&color=65D5FF&center=true&vCenter=true&width=600&lines=CSE+AIML+Student+%40+Chandigarh+University;155+problems+solved+on+LeetCode;Exploring+DSA%2C+SQL+and+AI%2FML;Learning+something+new+with+every+build"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=65D5FF&center=true&vCenter=true&width=650&lines=CSE+AIML+Student+%40+Chandigarh+University;150%2B+LeetCode+problems+solved;Exploring+algorithms+and+intelligent+systems;Learning+something+new+with+every+build"/>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-pvrinbytes-102A43?style=flat-square&logo=github&logoColor=white)](https://github.com/pvrinbytes)
-[![LeetCode](https://img.shields.io/badge/LeetCode-My_Profile-102A43?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/pvrinbytes/)
+[github](https://github.com/pvrinbytes) · [leetcode](https://leetcode.com/u/pvrinbytes/)
 
 </div>
 
 ---
 
-### `01 — THE PERSON BEHIND THE CODE`
+### a little about me
 
-Hey, I'm **Paramvir**.
+CSE AIML student at Chandigarh University, exploring software development, DSA and AI/ML — one problem at a time.
 
-I'm a Computer Science student specialising in Artificial Intelligence and Machine Learning at Chandigarh University.
-
-I enjoy the challenge of turning a confusing problem into a clear solution. Whether it's working through an algorithm, understanding how databases operate or exploring intelligent systems, I'm always looking for something new to learn and build.
-
-**A few things about my journey:**
-- 150+ problems solved on LeetCode.
-- Building a stronger foundation in Data Structures and Algorithms.
-- Exploring SQL and database management.
-- Interested in AI/ML and practical software development.
-
----
-
-### `02 — WHAT I WORK WITH`
+### the tools i use
 
 <div align="center">
 
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=cpp,java,mysql&theme=dark" />
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,java,mysql,git,github,vscode&theme=dark"/>
 
 </div>
 
-`MySQL Workbench` · `Problem Solving` · `Database Systems`
+`C++` · `Java` · `SQL` · `Git` · `GitHub` · `VS Code` · `MySQL Workbench`
 
 ---
 
-### `03 — THE PROBLEM-SOLVING JOURNEY`
+### solving, one problem at a time
+
+155 problems solved, with every challenge bringing a new way to think.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/150%2B-Problems%20Solved-087CA7?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-<br/><br/>
+<img src="https://leetcard.jacoblin.cool/pvrinbytes?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="100%" alt="LeetCode statistics and activity heatmap"/>
 
 <a href="https://leetcode.com/u/pvrinbytes/">
-  <img src="https://leetcard.jacoblin.cool/pvrinbytes?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Paramvir's LeetCode statistics"/>
+  explore my leetcode profile ↗
 </a>
 
-<br/>
-
-[Explore my LeetCode profile ↗](https://leetcode.com/u/pvrinbytes/)
-
 </div>
 
 ---
 
-### `04 — GITHUB ACTIVITY`
+### my github activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pvrinbytes&bg_color=050B18&color=65D5FF&line=168AAD&point=FFFFFF&area=true&hide_border=true&radius=8" alt="GitHub contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pvrinbytes&bg_color=050B18&color=65D5FF&line=168AAD&point=FFFFFF&area=true&hide_border=true&radius=8" alt="GitHub activity graph"/>
 
 </div>
 
@@ -82,10 +57,8 @@ I enjoy the challenge of turning a confusing problem into a clear solution. Whet
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087CA7,55:0B3154,100:050B18&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:087CA7,55:0B3154,100:050B18&height=100&section=footer"/>
 
-**Think deeper. Code smarter. Keep evolving.**
-
-<sub>Thanks for stopping by — see you in the next commit.</sub>
+*think. build. improve.*
 
 </div>
